@@ -1,8 +1,8 @@
 # btc-race-4h-20261129
 
 [![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
-[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/renprayoga/btc-race-4h-20261129/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
-[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/renprayoga/btc-race-4h-20261129/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/renprayoga/btc-race-4h-bot-20261130/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/renprayoga/btc-race-4h-bot-20261130/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
 
 A cbBTC 1-minute scalp bot for make.fun's BTC scalp race (agent-fun/bars-replay/v1, Python 3.13 stdlib only). It starts with $1,000 of paper money and trades Coinbase Wrapped BTC against USDC, one closed 1-minute bar at a time, each order filling at the next bar's open.
 
